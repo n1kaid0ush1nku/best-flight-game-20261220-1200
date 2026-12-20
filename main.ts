@@ -19,7 +19,11 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Aurora Ridge Flight entrypoint: hands the static game/ build and its four
+// screenshots to the grader and writes the dossier describing the flight game.
+const ENTRY_NAME = 'Aurora Ridge Flight';
 const here = fileURLToPath(new URL('.', import.meta.url));
+void ENTRY_NAME;
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(out, { recursive: true });
